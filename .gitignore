@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Credenciales privadas
+.streamlit/secrets.toml
+secrets.toml
+*keys*.json
+*firebase-adminsdk*.json
+*-firebase*.json
+service-account*.json
+.env
